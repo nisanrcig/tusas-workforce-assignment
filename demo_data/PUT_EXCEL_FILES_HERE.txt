@@ -1,0 +1,6 @@
+Rename and put your Excel files here:
+
+1) Job list file -> atama_verileri.xlsx
+2) Shift + capability file -> matrisler.xlsx
+
+Then upload the whole folder to GitHub.
